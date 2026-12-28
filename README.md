@@ -31,7 +31,7 @@ python3 -B audit.py
 python3 -B audit.py --full
 ```
 
-The first command verifies the manifest, interval and direction coverage, the identity of the recorded triples, and the classification of all 4641 representations of the 678 numbers. It checks the complete CSV of 677 qualified cases. It reads existing trace entries. The second command additionally runs the two polynomial checks, the two independent enumerations, the residue analysis and the prime scans. These five original programs and their outputs are preserved in [certificates](certificates). Their messages and field names are in Spanish. See [the file guide](DATA.md).
+The first command verifies the manifest, interval and direction coverage, the identity of the recorded triples, and the classification of all 4641 representations of the 678 numbers. It checks the complete CSV of 677 qualified cases. It reads existing trace entries. The second command additionally runs the two polynomial checks, the two independent enumerations, the residue analysis and the prime scans. These five programs and their recorded outputs are available in [certificates](certificates). Their messages and field names are in Spanish. See [the file guide](DATA.md).
 
 To compare the five original public records with this list, use an existing local copy of [Bonfioli's snapshot](https://github.com/ElVec1o/erdos634_primes_and_N200/tree/3680042ed966dd9b1ad052950b1e971fb2236e95) with its original line endings. No third-party database is bundled.
 

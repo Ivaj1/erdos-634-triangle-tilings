@@ -36,7 +36,7 @@ def shapes(n):
                 if gcd(e,f)==1:
                     yield 'theta',e,f,t
                     if f<2*e:yield 'doble',e,f,t
-            for typ,v,q in [('alfa',y-x,2*x-y),('QP',y-x,2*y-3*x)]:
+            for typ,v,q in [('alfa',y-x,y-2*x),('QP',y-x,2*y-3*x)]:
                 if square(v) and square(q):
                     e,f=isqrt(q),isqrt(v)
                     if 0<e<f and gcd(e,f)==1:yield typ,e,f,t
@@ -78,6 +78,7 @@ def table(file,rows):
             data=list(csv.reader(f))
         need(data==[list(map(str,row)) for row in rows],file+' alterado')
 def main():
+    need(('alfa',1,2,1) in set(shapes(21)) and ('alfa',1,2,1) not in set(shapes(45)),'alfa')
     a=origins()
     labels=Counter()
     primes=[]

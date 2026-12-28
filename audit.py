@@ -107,6 +107,17 @@ def audit_counts(emit):
     index = read_csv(C / "numeros.csv")
     old = {int(r["N"]): r for r in index}
     require(len(old) == len(index) == 1109, "number table")
+    # Direct check of just the corrected row. b >= 2f-1 and Q > f^2.
+    limit = max(old)
+    f = 2
+    while (2*f-1)*f*f <= limit:
+        for e in range(1,f):
+            if gcd(e,f) != 1:
+                continue
+            product = (f*f-e*e)*(2*f*f-e*e)
+            for t in range(1,isqrt(limit//product)+1):
+                require(product*t*t not in old, ("alpha",e,f,t))
+        f += 1
     require(Counter(r["veredicto"] for r in index) ==
             {"excluido": 678, "otra_opcion": 259, "clasico": 172}, "status totals")
     by_n = defaultdict(set)

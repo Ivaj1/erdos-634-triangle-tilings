@@ -16,7 +16,11 @@
 
 [known.csv](data/known.csv) credits the single already located global exclusion. [other_beta_pairs.csv](data/other_beta_pairs.csv) records both pairs for the 28 equal-count hits. [catalog_sources.json](data/catalog_sources.json) pins five public files for the optional comparison.
 
-## Original arithmetic artifacts
+## Correction to the alpha inversion
+
+For $x=b$ and $y=Q$ we have $y-x=f^2$ and $y-2x=e^2$. An earlier draft reversed the sign of the second expression in the divisor method and its description. For $(e,f,t)=(1,2,1)$ the correct product is $3\cdot7=21$. The old expression missed this witness and returned it spuriously for $5\cdot9=45$. Both examples are now regression tests. Checking the alpha row alone over every square divisor of all 1109 recorded counts gives no hits with either sign. The direct enumerator already used $bQ$. All data files and verdicts are unchanged.
+
+## Arithmetic artifacts
 
 | Path under certificates | Contents |
 |---|---|
