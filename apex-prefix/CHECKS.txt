@@ -1,0 +1,37 @@
+Python 3.12.14
+Public baseline and direction note verified against both manifests: 40 files.
+Fan arithmetic checked in both angle groups. No geometric inference from samples.
+All 13 squared area identities verified by exact degree-bounded interpolation.
+Inversion controls passed for all 13 families. Six unsupported exclusions rejected.
+Main pairs by J [(24, 398), (27, 279)] counts by sector [('12p', 71), ('4p', 211), ('other', 395)]
+All 677 counts outside the classical set. Independently obtained 4637 rows.
+By family and scale [(('W', 2), 198), (('beta', 2), 1075), (('doble', 1), 631), (('doble', 2), 1008), (('theta', 1), 672), (('theta', 2), 1053)]
+By proof [('W_2e_high', 112), ('W_2e_low', 86), ('beta_both_ends', 28), ('beta_length', 161), ('double_leg', 1639), ('prefix_lemma_B_24', 398), ('prefix_lemma_B_27', 312), ('prefix_too_deep', 176), ('theta_base', 1725)]
+Corrected inverse recovers (3,5) at C=656 and rejects (1,2) at C=45.
+Old and corrected alpha sets empty on 1109 archived counts. Direct alpha scan agrees.
+All 8893 archived representation keys agree with the corrected inversion.
+No alpha change on the auxiliary 12p domain either. Primes checked: 8129
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'Prefix634.firstClamp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prefix634.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prefix634.exceptionalMirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prefix634.coverCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prefix634.shortA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prefix634.lowerEnds' depends on axioms: [propext, Quot.sound]
+'Prefix634.prefixInduction' depends on axioms: [propext, Quot.sound]
+'Prefix634.pureA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prefix634.pureB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prefix634.mixedC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prefix634.opposedTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prefix634.transverseClamp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boundary634.stoppedBlock' depends on axioms: [propext]
+'Boundary634.orientations' depends on axioms: [propext]
+'Boundary634.noGammaStart' depends on axioms: [propext, Quot.sound]
+'Height634.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Height634.apex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Height634.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Height634.noIntegerAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Height634.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Height634.shortCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Height634.nonintegralBase' depends on axioms: [propext, Quot.sound]
+'Height634.branchBalance' depends on axioms: [propext, Quot.sound]

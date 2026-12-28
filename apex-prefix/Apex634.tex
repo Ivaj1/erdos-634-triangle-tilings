@@ -1,0 +1,280 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\usepackage{lmodern,amsmath,amssymb,booktabs,longtable,array,calc}
+\usepackage[margin=21mm,top=23mm,bottom=22mm,headheight=22pt,headsep=9mm]{geometry}
+\usepackage{xcolor,tikz,fancyhdr,titlesec,hyperref}
+\definecolor{ink}{HTML}{132C41}
+\definecolor{sea}{HTML}{006B68}
+\definecolor{sky}{HTML}{DFEFEE}
+\definecolor{gold}{HTML}{AD5321}
+\definecolor{steel}{HTML}{506878}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Erdos 634. From the apex to the height obstruction},pdfauthor={Ivaj}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\bfseries\color{sea} ERD\H OS 634 \quad / \quad APEX PREFIX}
+\fancyhead[R]{\footnotesize\sffamily\color{steel}SEPARATE REVIEW NOTE \quad 28 DECEMBER 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{steel}Ivaj \quad $\cdot$ \quad From the apex to the height obstruction}
+\fancyfoot[R]{\sffamily\bfseries\color{sea}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{sea}\leaders\hrule height 0.5pt\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.1pt plus 0.5pt}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\titleformat{\section}{\sffamily\Large\bfseries\color{ink}}{}{0pt}{}
+\titleformat{\subsection}{\sffamily\large\bfseries\color{sea}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{8pt}{6pt}
+\titlespacing*{\subsection}{0pt}{9pt}{3pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{2pt}}
+\newcommand{\lead}[1]{{\sffamily\bfseries\color{sea}#1}\enspace}
+\newcommand{\namepart}[1]{{\sffamily\bfseries\small\color{gold}#1}\par}
+\raggedbottom
+\clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{5pt plus 1pt}
+\setlength{\belowdisplayskip}{5pt plus 1pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{3pt}
+
+\newcommand{\plate}[1]{\clearpage\namepart{#1}}
+\newcommand{\fronthead}[1]{{\sffamily\bfseries\LARGE #1\par}\medskip}
+\tikzset{vtx/.style={circle,draw=white,line width=.4pt,fill=sea,inner sep=1.9pt},cell/.style={line width=.7pt,draw=ink,fill=sky},downcell/.style={line width=.6pt,draw=ink,fill=orange!13},pathline/.style={line width=1.6pt,draw=gold,line cap=round,line join=round},guide/.style={dashed,draw=steel,line width=.6pt}}
+\namepart{A SEPARATE NOTE FOR REVIEW \quad / \quad bwq59z}
+\fronthead{From the apex to the height obstruction}
+{\sffamily\large Ivaj \quad\textcolor{steel}{28 December 2026}\par}
+\bigskip
+\lead{Proposed Theorem A.}For coprime integers $0<e<f$, set $a=ef$, $b=f^2-e^2$, $c=f^2$ and $P=3f^2-e^2$. If the triangle with sides $(2fc,2fc,2eP)$ is tiled by congruent triangles with sides $(a,b,c)$, then
+\[
+ \boxed{\displaystyle \quad e^2+ef<f^2.\quad}
+\]
+A tiling is a finite exact union of closed triangles with pairwise disjoint interiors. Reflections and T-junctions are allowed. The tile count for this pair is $4P$.
+
+\lead{The change.}For $e/f>(\sqrt5-1)/2$ the proof forces only $f$ whole $c$ sides in total, counting both inner directions. No individual direction has to occur $f$ times. Every new step is an actual edge. The vertex at depth $f$ is too deep for the target or gives a forbidden sum of positive height drops.
+
+\medskip
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\sffamily\small,align=center}]
+\foreach \x/\titletext/\bodytext in {0/I/{Local matching\\and turns},3.92/II/{Direction bound\\without a grid},7.84/III/{Height descent\\and certificate},11.76/IV/{All shapes for\\the fixed list}}{
+\path[fill=sky,rounded corners=3pt] (\x,0) rectangle ++(3.43,1.87);
+\node[text=sea,font=\sffamily\bfseries] at (\x+1.715,1.48) {\titletext};
+\node at (\x+1.715,.68) {\bodytext};}
+\foreach \x in {3.49,7.41,11.33}{\draw[->,sea,thick](\x,.93)--++(.36,0);}
+\end{tikzpicture}
+\end{center}
+\medskip
+\lead{How to check the argument.}Start with the plates and Part I, \S\S 1, 2 and 8. The long part of the proof justifies the matching statements used in \S8. Its order is short rows, short turns, early conflicts, reflected columns, long rows, then long turns. Part II reproduces the preceding direction proof. Only \S\S 1--6 and 8 of that proof are necessary. Part III reproduces the depth lemma and arithmetic certificate, with the definitions gathered in one place.
+
+\lead{Scope of the list.}Part IV gives the exact application to 677 distinct integers, using general classification and rationality results stated there. It includes the other small-scale exclusions needed for those integers. A result about one pair of shapes alone cannot establish an exclusion for a number. Vico Bonfioli's earlier exclusion of $N=668$ is separate.
+
+\lead{Status and credit.}This is a proposed written proof for checking. Denis Paliy's manuscripts are central to the local and direction arguments. Their relevant steps are reconstructed here, with detailed attribution. Computer checks cover finite calculations and selected implications. The geometric proof is not formalized. No priority, independent validation or solution of the general problem is claimed.
+
+\medskip
+{\small\color{steel}Prepared for Ivaj with assistance from OpenAI Codex (GPT-6) in research, reasoning, writing and verification. The repository retains the earlier note, data, checkers and Lean sources. This revision treats a transverse T-junction in Part I, \S\S4 and 6.}
+
+\plate{PLATE 1 \quad / \quad THE FIRST POSSIBLE FAILURE}
+\fronthead{How a step would have to stop}
+In both diagrams $e/f=5/8$, and $c$ is the unit length. These are conditional local configurations. The broken line in the right panel illustrates the depth convention only.
+
+\begin{center}
+\begin{tikzpicture}[font=\small]
+\begin{scope}[shift={(-3.45,0)},scale=2.65]
+\coordinate (O) at (0,0);
+\coordinate (L) at (-.496902,-.352740);
+\coordinate (R) at (-.3125,-.949918);
+\coordinate (S) at (.3125,-.949918);
+\coordinate (K) at (.81543,-.57886);
+\coordinate (T) at (.19043,-.57886);
+\draw[guide] (L)--(-.81543,-.57886);
+\path[cell] (O)--(L)--(R)--cycle;
+\path[downcell] (O)--(R)--(T)--cycle;
+\path[cell] (O)--(T)--(K)--cycle;
+\draw[guide] (T)--(S);
+\draw[pathline] (O)--node[pos=.71,right]{$c$}(R);
+\draw[line width=1.25pt,sea] (O)--node[pos=.76,right]{$b$}(T);
+\foreach \q in {O,L,R,T,K}{\node[vtx] at (\q){};}
+\node[above] at (O){apex};
+\node[left] at (L){$L$};
+\node[below left] at (R){$R$};
+\node[right] at (K){$K$};
+\node[below] at (S){$S$};
+\node at (-.27,-.302){$\alpha$};
+\node at (0,-.31){$\alpha$};
+\node at (.36,-.425){$\alpha$};
+\end{scope}
+\begin{scope}[shift={(3.45,.34)},x=.65cm,y=.47cm]
+\foreach \j in {1,...,8}{\draw[steel!30](-4,-\j)--(4,-\j);}
+\draw[guide] (0,0)--(-2.5,-8) (0,0)--(2.5,-8);
+\draw[pathline](0,0)--(-.3125,-1)--(0,-2)--(-.3125,-3)--(-.625,-4)--(-.3125,-5)--(0,-6)--(.3125,-7)--(0,-8);
+\foreach \u/\v in {0/0,-.3125/1,0/2,-.3125/3,-.625/4,-.3125/5,0/6,.3125/7,0/8}{\node[vtx] at (\u,-\v){};}
+\node[above] at (0,0){depth $0$};
+\node[right] at (4,-4){$4$};
+\node[right] at (4,-8){$f$};
+\node[left] at (-1.6,-4){$R$};
+\node[right] at (1.6,-4){$S$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\lead{At the apex.}The middle corner uses $cR$ and $bS$ after reflection. In this drawing the left neighbor shares $cR$ and the right one shares $bS$. Each pair of successive rays makes an angle $\alpha$. Both inner directions add one depth unit per $c$ step.
+
+\medskip
+\begin{center}
+\begin{tikzpicture}[scale=2.52,font=\small]
+\begin{scope}[x={(1cm,0cm)},y={(.49036cm,.36178cm)}]
+\foreach \i in {0,...,3}{\path[cell] (\i,0)--(\i+1,0)--(\i,1)--cycle;}
+\foreach \i in {0,...,2}{\path[downcell] (\i+1,0)--(\i,1)--(\i+1,1)--cycle;}
+\foreach \i in {0,...,2}{\draw[line width=.8pt,steel,dashed] (\i,1)--(\i+1,1)--(\i,2)--cycle;}
+\draw[guide] (0,1)--(0,2);
+\draw[sea,very thick] (0,1)--(3,1);
+\draw[pathline] (4,0)--(3,1);
+\draw[gold,thick,dashed] (3,1)--(2,2)--(1.6,2.4);
+\foreach \i/\j in {0/0,1/0,2/0,3/0,4/0,0/1,3/1,2/2}{\node[vtx] at (\i,\j){};}
+\node[below] at (0,0){$P$};
+\node[below] at (1,0){$X$};
+\node[above left] at (0,1){$Y$};
+\node[below] at (4,0){$Z_0$};
+\node[right] at (3,1){$Z_1$};
+\node[above right] at (2,2){$Z_2$};
+\node[above] at (1,2){shorter row};
+\node[below] at (2.5,0){four $c$ sides};
+\node at (.49,.31){up};
+\node at (.68,.69){down};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\lead{Shortening a row.}At a clamped $Z_0$, a first opponent of length other than $a$ would have to pass over $Z_1$. Otherwise there is a whole cover of $a$ starting incorrectly. The three earlier standard down cells supply the wall $YZ_1$. A shortened row ending at $Z_1$ inherits the obstruction toward $Z_2$. The dashed cells illustrate the whole-row alternative. A shorter terminal run is enough.
+
+\lead{Where the proof has to work.}A T-junction may change the cover at $Y$. A turn can also move the initial transverse test. Part I, \S\S 3--7, accounts for both possibilities without assuming that the dashed row is present.
+
+\medskip
+\begin{center}
+\begin{tikzpicture}[font=\small]
+\def\al{36.419914}
+\def\be{35.370129}
+\foreach \shift/\count/\lab/\titletext in {-3.45/1/{\gamma}/{standard match},3.45/3/{\beta}/{reflected match}}{
+\begin{scope}[shift={(\shift,0)}]
+\draw[fill=orange!15,draw=ink] (0,0)--({\count*\al}:1.68) arc ({\count*\al}:{180-\be}:1.68)--cycle;
+\draw[fill=steel!15,draw=ink] (0,0)--({180-\be}:1.68) arc ({180-\be}:180:1.68)--cycle;
+\foreach \i in {1,...,\count}{
+\draw[fill=sky,draw=ink] (0,0)--({(\i-1)*\al}:1.68) arc ({(\i-1)*\al}:{\i*\al}:1.68)--cycle;
+\node at ({(\i-.5)*\al}:1.15) {$\alpha$};}
+\node at ({180-.5*\be}:1.15){$\beta$};
+\node at ({(180-\be+\count*\al)/2}:1.15) {$\lab$};
+\draw[pathline] (0,0)--({180-\be}:1.7);
+\draw[ink,->] (-2.02,0)--(2.02,0);
+\node[vtx] at (0,0){};
+\node[below] at (0,-.08){\titletext};
+\end{scope}}
+\end{tikzpicture}
+\end{center}
+\lead{Why a match forces an exit.}In the half-plane above the line, the incoming $\beta$ and the match across the orange slant leave one or three $\alpha$ sectors. In either case the first sector above the forward ray contains the next whole $c$ side along one of its two rays.
+
+\plate{PLATE 2 \quad / \quad THE TWO NONLOCAL TESTS}
+\fronthead{Alignment and reflected columns}
+\lead{A first common endpoint.}Straighten a bridge into an interval of lengths on two banks. The rows are offset vertically for clarity. At $e/f=5/8$ take $k=j=2$ and assume a first common endpoint at $E$. We display one candidate word before the angular tests.
+\begin{center}
+\begin{tikzpicture}[x=3.63cm,y=1cm,font=\small]
+\foreach \x/\l in {0/D,1/U,2/P,2.609375/V,3.21875/E}{
+\draw[guide] (\x,.8)--(\x,1.75);
+\node[above] at (\x,1.79){$\l$};}
+\foreach \x/\y/\t in {0/1/c,1/2/c,2/2.609375/b,2.609375/3.21875/b}{
+\draw[sea,line width=1.45pt] (\x,1.65)--(\y,1.65) node[midway,below]{$\t$};}
+\foreach \x in {0,1,2,2.609375,3.21875}{\node[vtx] at (\x,1.65){};}
+\foreach \x/\y/\t in {0/.609375/b,.609375/1.21875/b,1.21875/2.21875/c,2.21875/3.21875/c}{
+\draw[gold,line width=1.45pt] (\x,.46)--(\y,.46) node[midway,below]{$\t$};}
+\foreach \x in {0,.609375,1.21875,2.21875,3.21875}{\node[vtx,fill=gold] at (\x,.46){};}
+\draw[ink,thick] (0,1.65)--(0,.46) (3.21875,1.65)--(3.21875,.46);
+\draw[->,steel] (0,-.37)--(1.21875,-.37) node[midway,below] {initial block};
+\draw[<-,steel] (1.21875,-.37)--(3.21875,-.37) node[midway,below] {possible reverse run};
+\end{tikzpicture}
+\end{center}
+Before $E$ the transverse tests have a straight sector. At $E$ a final $b$ would give an earlier common endpoint. For a final $C_2$ one reads back from $E$ and uses the supporting strip. If the cover has exchanged $ec$ for $fa$, Part I, \S7, must also exclude $A_2$.
+
+\medskip
+\lead{When two lengths exchange roles.}Take $A,B,C,D$ at angles $0,\alpha,2\alpha,3\alpha$. A reflected match at $Y_0$ puts its next side on the column of the transposed row. The drawing uses the same ratio as Plate 1.
+\begin{center}
+\begin{tikzpicture}[font=\small,scale=2.55]
+\foreach \i in {0,...,3}{
+\coordinate (Y\i) at ({.1797924*\i},{.58224787*\i});
+\coordinate (Z\i) at ({.1797924*\i-.50964355},{.58224787*\i+.36178508});}
+\coordinate (T) at (-1,0);
+\path[cell] (T)--(Y0)--(Z0)--cycle;
+\foreach \i/\j in {0/1,1/2,2/3}{
+\path[downcell] (Y\i)--(Z\i)--(Z\j)--cycle;
+\path[cell] (Y\i)--(Y\j)--(Z\j)--cycle;
+\draw[sea,line width=1.1pt] (Y\i)--(Y\j);}
+\draw[pathline] (Y0)--(Z0) (Y3)--(Z3);
+\draw[guide] (Z3)--++(-.50964355,.36178508);
+\foreach \i in {0,...,3}{
+\node[vtx] at (Y\i){};\node[vtx] at (Z\i){};
+\node[right] at (Y\i){$Y_{\i}$};
+\node[left] at (Z\i){$Z_{\i}$};}
+\node[below] at (-.5,0){last $cA$ of $H$};
+\draw[<-,steel] (-.27,.42)--(-1.12,.78) node[left,align=right]{reflected\\match};
+\draw[<-,steel] (.27,.87)--(1,.91) node[right]{$bC$ steps};
+\draw[<-,steel] (.2679,1.427)--(1,1.55) node[right]{$cD$ side};
+\draw[<-,steel] (.28,1.93)--(1.04,2.21) node[right]{tested slant};
+\draw[<-,steel] (-.239955,1.2352)--(-1.07,1.38) node[left,align=right]{parallel\\$b$ cover};
+\end{tikzpicture}
+\end{center}
+\[
+ Y_j=Y_0+jbC,\qquad Z_j=Y_j+bB-cA=Y_j+cD-bC .
+\]
+The two $\gamma$ angles at $Z_0$ and a hypothetical diagonal straddle at $Z_3$ clamp the far side of the column. Its cover is pure $b$. The two cases of the special test in \S5 use the earlier row $H$ to show that the obstruction cannot persist. The dashed line indicates its required continuation. Neither plate assumes a tiling exists.
+
+\plate{PART I \quad / \quad THE LOCAL EXTENSION}
+\input{prefix}
+\plate{PART II \quad / \quad DIRECTION CONTROL}
+\input{directions}
+\plate{PART III \quad / \quad FROM DEPTH TO INTEGRAL SEPARATION}
+\section{The height contradiction}
+Keep the notation of Part II and assume $r>g=(\sqrt5-1)/2$. We include the depth lemma from the earlier note. Part I now supplies a vertex to which it applies.
+\input{depth}
+\subsection{Notation for the certificate}
+For the following excerpt we retain the original section and equation numbers. Set $D(X)=1-2X^2$, $U_{-1}=-1$ and $\sigma_s=\operatorname{sgn}(F_s(r))$. The value $J$ in the lemma is 24 for $25e\le16f$ and 27 otherwise, by Part II, \S8. Irrationality of $\delta/\pi$ makes $U_j(r)$ nonzero for every $j\ge1$. The necessary equality from the depth argument is
+\[
+\sum_s |F_s(r)|=\sum_s\sigma_s F_s(r)=fD(r)>0,\qquad
+F_s\in\mathcal F_J=\{U_j,XU_j,(1-X^2)U_j:1\le j\le J\}.\tag{1}
+\]
+\input{arithmetic}
+\plate{PART IV \quad / \quad APPLICATION TO THE COMPLETE LIST}
+\input{scope}
+
+\clearpage
+\namepart{REPRODUCIBILITY}
+\subsection{Verification guide}
+The accompanying directory has one row per representation in \texttt{scope.csv}. Run \texttt{python3 -B check.py} in the apex-prefix directory. It reconstructs the rows, assigns their exclusions from the mathematical predicates and compares the resulting keys with the older data. It also verifies the identities by exact evaluation on the interpolation grid, checks local angle arithmetic and verifies both prior manifests. The bounds on degree are proved in the text. Use \texttt{python3 -B check\_alpha.py} for the sign regression tests.
+
+\texttt{Prefix634.lean} uses Lean 4.12.0 with the standard library. Its \texttt{pureA}, \texttt{pureB} and \texttt{mixedC} prove the cover inventories from the actual length equations with a B\'ezout identity. The angle lemmas start from coefficient equations. The other results include the numerical budgets for an earlier conflict, a transposed column and a long turn, and the lower-band end count. The additional checks \texttt{opposedTurn} and \texttt{transverseClamp} concern the allowances in \S\S4 and 6. In \texttt{prefixInduction}, the geometric extension is an explicit hypothesis. Its written proof is Part I. \texttt{Boundary634.lean} proves the stopped-block and orientation lemmas on arbitrary finite words, and the exclusion of a first $\gamma$ start under the predecessor and reverse-run conditions of Part I, \S6. The prior \texttt{Height634.lean} concerns separate arithmetic implications in Parts II and III.
+
+\subsection{The left endpoint in Part I}
+At the end of the horizontal extension in \S6, the initial $b$ of the first $C_1$ can meet a side passing through its starting vertex. In angular order the local fan can have $\alpha$, a straight sector, $\beta$ and $\gamma$. This fills $2\pi$. Excluding a corner neighbor of angle $\gamma$ alone would miss this case.
+
+For that reason \S4 allows the opposing run in the third conflict to use numerical allowances. Only the original supporting run needs the recorded history. If a transverse chain from the new endpoint meets a clamp within $q\le w-e$ steps, it provides the extension for that opposing run. The straight sector prevents a further shift through the endpoint. The inequality $T+q\le F-e<e$ then gives the conflict. Without such a clamp, Rule D applies through the required range. The two new numerical lemmas check the bounds in this argument. The geometric interpretation of each bound remains a written deduction.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\sffamily\small}]
+\pgfmathsetmacro{\ang}{2*asin(13/40)}
+\pgfmathsetmacro{\bet}{(180-3*\ang)/2}
+\pgfmathsetmacro{\last}{180+\ang+\bet}
+\fill[sky] (0,0)--(0:1.75) arc (0:\ang:1.75)--cycle;
+\fill[sea!13] (0,0)--(\ang:1.75) arc (\ang:{180+\ang}:1.75)--cycle;
+\fill[orange!13] (0,0)--({180+\ang}:1.75) arc ({180+\ang}:\last:1.75)--cycle;
+\fill[steel!10] (0,0)--(\last:1.75) arc (\last:360:1.75)--cycle;
+\draw[ink,thin] (0,0) circle (1.75);
+\draw[ink] (\last:1.75)--(0,0)--(2,0) node[right] {$+A$};
+\draw[pathline] ({180+\ang}:2.05) node[left] {$-B$} -- (\ang:2.05) node[right] {$+B$};
+\node[vtx] at (0,0){};
+\node[below right,inner sep=2pt] at (0,0) {$L$};
+\node at ({\ang/2}:1.23) {$\alpha$};
+\node at ({90+\ang}:1.03) {$\pi$};
+\node at ({180+\ang+\bet/2}:1.24) {$\beta$};
+\node at ({180+\last/2}:1.15) {$\gamma$};
+\node[text width=8.6cm,anchor=west,align=left,text=ink] at (3.3,0) {
+\textbf{\color{sea}Local angle test at $L$}\par\smallskip
+The orange line is a single side through $L$. The first $C_1$ occupies the blue sector. The $\gamma$ sector is supplied if the reversed up cells reach $L$. Each angle is shown for $e/f=13/20$. Only the local fan is drawn. Neither a full alignment nor a tiling is assumed.};
+\end{tikzpicture}
+\end{center}
+\lead{Reading the proof.}A check of the written argument should concentrate on the reverse strip in Part I, \S3, the early induction in \S4, the reflected terminal match in \S5 and the uses of that match in \S\S6--8. Neither the coefficient calculations nor the list enumeration check those planar steps. The unchanged polynomial trace is supplied with both exact verifiers. The earlier note records the inputs used at that stage. Its earlier status statements concern that version only.
+
+\end{document}
