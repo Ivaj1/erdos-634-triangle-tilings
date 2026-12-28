@@ -1,0 +1,197 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\usepackage{lmodern,amsmath,amssymb,booktabs,longtable,array,calc}
+\usepackage[margin=23mm,top=22mm,bottom=22mm,headheight=22pt,headsep=9mm]{geometry}
+\usepackage{xcolor,tikz,fancyhdr,titlesec,hyperref}
+\definecolor{ink}{HTML}{132C41}
+\definecolor{sea}{HTML}{006B68}
+\definecolor{sky}{HTML}{DFEFEE}
+\definecolor{gold}{HTML}{AD5321}
+\definecolor{steel}{HTML}{506878}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Erdos 634. The direction budget at beta scale two},pdfauthor={Ivaj}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\bfseries\color{sea} ERD\H OS 634 \quad / \quad BETA AT SCALE TWO}
+\fancyhead[R]{\footnotesize\sffamily\color{steel}REVIEW NOTE \quad 28 DECEMBER 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{steel}Ivaj \quad $\cdot$ \quad Direction bound and height obstruction}
+\fancyfoot[R]{\sffamily\bfseries\color{sea}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{sea}\leaders\hrule height 0.5pt\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.1pt plus 0.5pt}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\titleformat{\section}{\sffamily\Large\bfseries\color{ink}}{}{0pt}{}
+\titleformat{\subsection}{\sffamily\large\bfseries\color{sea}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{8pt}{6pt}
+\titlespacing*{\subsection}{0pt}{9pt}{3pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{2pt}}
+\newcommand{\lead}[1]{{\sffamily\bfseries\color{sea}#1}\enspace}
+\newcommand{\namepart}[1]{{\sffamily\bfseries\small\color{gold}#1}\par}
+\raggedbottom
+\clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{5pt plus 1pt}
+\setlength{\belowdisplayskip}{5pt plus 1pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{3pt}
+\namepart{REPLY TO THE DIRECTION QUESTION \quad / \quad bwq59z}
+{\sffamily\bfseries\LARGE The $f^2$ tiles come out before division\par}
+\vspace{4pt}
+\lead{Setting.}Let $0<e<f$ be coprime, $a=ef$, $b=f^2-e^2$, $c=f^2$, $P=3f^2-e^2$, $r=e/f$ and $2e^2<f^2$. Assume a finite tiling of the closed triangle of sides $2fc,2fc,2eP$ by closed triangles of sides $a,b,c$ with disjoint interiors and exact union. Both hands and T-junctions are allowed. Area gives $N=4P$. Orient the base horizontally and put $w=\exp(-i\delta)$ with $2\cos\delta=r$. A tile has $a,c$ exponents $j,j+3$ in directions $\pm w^k$. Call $j$ its lower index.
+
+\lead{What is counted.}The proof in Part I, §§2--6, labels the tiles by cosets and partitions each coset by lower index. At the exterior coset only $-3,0$ can be exceptional. The lower indices admit an interval cover of total weight $W$ with
+\[
+ W\le p+q,\qquad 2bp\le\sum_{\text{paid parts }U} n_U,\qquad q\le2.
+\]
+Here $p$ counts parts containing tiles and no exception, $q$ counts parts containing an exception, and $n_U$ counts tiles of that part's own coset and indices. The population sets are disjoint. Each paid part costs at least $2b$ by a local balance, a second moment and a parity argument. The proof establishes this accounting directly from the tiling.
+
+\lead{Where the grid goes.}Assume additionally the full triangular grid of order $f$ on $p_0=cw^{-3}$ and $q_0=-bw^{-1}$, starting at the apex or shifted along its left leg as in §7, or the reflected grid. Since $q_0-p_0=a$, every grid cell has lower index $-3$ (reflected, $0$). At each fixed $p_0$ index, the first up cell owns an exterior $c$ edge. Cross its $a$ edge to a down cell, then its $c$ edge to the next up cell. Repetition puts the whole strip in the exterior coset. Cuts cannot divide a single index of a coset. Thus all $f^2$ grid cells lie in a part with an exception. No paid population includes any of them.
+\[
+ \boxed{\displaystyle 2bp\le4P-f^2,\qquad
+ W\le 2+\left\lfloor\frac{4P-f^2}{2b}\right\rfloor .}
+\]
+\lead{The two caps.}The quotient is $(11-4r^2)/(2-2r^2)$. It is below $8$ for $r\le16/25$ since $12r^2<5$, and below $9$ throughout $2r^2<1$. The cover has weight $1+\lceil\operatorname{length}/3\rceil$ per interval. With $m$ intervals, their total length is at most $3(W-m)$ and the $m-1$ possible gaps have length at most three by contact connectivity. The lower span is at most $3W-3$, so the side span is at most $3W$. Both $-3$ and $3$ occur. Therefore $|k|\le 3W-3$, giving \textbf{$J=24$ or $27$}, respectively.
+
+\lead{A second route.}Without assuming a grid, the central apex tile protects the gap $(-3,0)$, so $q=1$. Part I, §8 gives the same caps. Both arguments adapt Denis Paliy's method. The outstanding apex-walk issue is separate.
+\clearpage
+\namepart{TWO WAYS TO REDUCE THE DIRECTION BUDGET}
+\section{The exterior strip and the central tile}
+\lead{Left.}The shaded grid illustrates the additional hypothesis in Part I, §7. The darker strip starts on the exterior leg. Its successive cells are connected by whole $a,c$ sides. Translating the grid along the leg leaves that argument unchanged.
+
+\lead{Right.}The central tile is forced up to reflection by the three apex angles. Its lower index belongs to a different class from either exceptional index. Rooting the tree at the exterior coset puts this tile in a strict descendant.
+\vspace{4pt}
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=stealth]
+\def\r{0.625}
+\pgfmathsetmacro{\s}{sqrt(1-\r*\r/4)}
+\pgfmathsetmacro{\z}{1-\r*\r}
+\pgfmathsetmacro{\h}{\r*(3-\r*\r)/2}
+\pgfmathsetmacro{\v}{\z*\s}
+\begin{scope}[shift={(3.65,0)},scale=.272]
+\coordinate (O) at (0,0);
+\coordinate (D) at ({-16*\h},{-16*\v});
+\coordinate (E) at ({16*\h},{-16*\v});
+\draw[ink,thick] (O)--(D)--(E)--cycle;
+\pgfmathsetmacro{\qx}{-\z*\r/2}
+\begin{scope}[x={(-\h cm,-\v cm)},y={(\qx cm,-\v cm)}]
+\fill[sky] (0,0)--(8,0)--(0,8)--cycle;
+\fill[sea!45] (3,0)--(4,0)--(4,4)--(3,5)--cycle;
+\foreach \i in {0,...,8} {
+\draw[sea,line width=0.46pt] (\i,0)--(\i,{8-\i}) (0,\i)--({8-\i},\i) (\i,0)--(0,\i);
+}
+\draw[gold,line width=1.15pt] (3,0)--(4,0);
+\draw[gold,line width=.9pt,->] (3.42,.12)--(3.42,4.2);
+\end{scope}
+\node[above] at (O) {$O$};
+\node[below] at (D) {$D$};\node[below] at (E) {$E$};
+\end{scope}
+\begin{scope}[shift={(11.5,0)},scale=3.22]
+\coordinate (U) at (0,0);
+\coordinate (V) at ({-\r/2},{-\s});
+\coordinate (W) at ({\z*\r/2},{-\z*\s});
+\fill[sky] (U)--(V)--(W)--cycle;
+\draw[ink,thick] ({-1.13*\h},{-1.13*\v}) node[left] {$L$} --(U) node[above] {$O$}--({1.13*\h},{-1.13*\v}) node[right] {$K$};
+\draw[sea,thick] (U)--(V) node[below] {$cR$}--(W) node[right] {$bS$}--cycle;
+\draw[steel,dashed] (W)--({\r/2},{-\s});
+\node at (-.34,-.44) {$\alpha$};
+\node at (0,-.42) {$\alpha$};
+\node at (.34,-.44) {$\alpha$};
+\node[gold] at (-.51,-.96) {\small $j=-1$};
+\draw[gold,thin,->] (-.43,-.91)--(-.115,-.64);
+\end{scope}
+\node[sea,font=\sffamily\bfseries\small] at (3.65,-4.08) {Exterior grid at the apex};
+\node[sea,font=\sffamily\bfseries\small] at (11.5,-4.08) {Central hand A};
+\end{tikzpicture}
+\end{center}
+{\small\color{steel}Both diagrams use the exact shape ratio $e/f=5/8$. The left panel depicts only the grid hypothesis, with the rest of the target blank. It is not a construction of a tiling. The count $668$ was already excluded by Vico Bonfioli.}
+\vspace{5pt}
+
+\begin{center}
+\begin{tikzpicture}[x=3cm,y=1cm]
+\draw[steel,thick] (0,0)--(3,0);
+\draw[sea,line width=1.6pt] (0,.7)--(0,.9)--(3,.9)--(3,.7);
+\node[sea,above,font=\sffamily\bfseries\small] at (1.5,.9) {The two root exceptions stay together};
+\foreach \i/\j in {0/-3,3/0}{
+ \fill[sea] (\i,0) circle(2.5pt);\node[below=3pt] at (\i,0) {$\j$};}
+\foreach \i/\j in {1/-2,2/-1}{
+ \fill[gold] (\i,0) circle(2.5pt);\node[below=3pt] at (\i,0) {$\j$};}
+\node[above=4pt,gold,font=\sffamily\small] at (1,0) {hand B};
+\node[above=4pt,gold,font=\sffamily\small] at (2,0) {hand A};
+\end{tikzpicture}
+\end{center}
+The two orange points are alternatives. Either one forces an inherited interval to meet the open gap. The cover rule then forbids the cut, giving
+\[
+ W\le1+\left\lfloor\frac{4P}{2b}\right\rfloor,\qquad
+ |k|\le3\left\lfloor\frac{4P}{2b}\right\rfloor .
+\]
+\lead{How to read this note.}Part I proves the direction bounds. Part II proves the depth obstruction and locates the remaining geometric issue. Part III reproduces the arithmetic proof and specifies the finite certificate. Part IV gives the dependencies of the 677 cases and the exact scope of the Lean checks.
+\clearpage
+\namepart{PART I \quad / \quad PROOF OF THE DIRECTION BOUNDS}
+\input{directions.tex}
+\subsection{Two checks on the rounding}
+Suppose the parameters in the following table are used in the bounds. Each entry in the last three columns is an upper bound for $W$ obtained with the stated information. No existence assertion is involved.
+\begin{center}
+\small
+\begin{tabular}{@{}ccrrrrrr@{}}
+\toprule
+$e$&$f$&$N$&$2b$&$f^2$& Two exceptions, no grid & Grid only & Apex only\\
+\midrule
+$5$&$8$&$668$&$78$&$64$&$10$&$9$&$9$\\
+$7$&$10$&$1004$&$102$&$100$&$11$&$10$&$10$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For $e/f=5/8$, the available paid population in the grid argument is at most $604$. This pays for seven parts, while $668$ would pay for eight. Either saving suffices for $|k|\le24$. For $e/f=7/10$, the available population is at most $904$, which pays for eight parts. The two routes now each give $|k|\le27$. These tests show why retaining the earlier two-exception estimate unchanged would leave an extra three directions at either end of the symmetric bound.
+
+\smallskip
+\lead{Logical separation.}Part I gives two ways to apply the same population bound. They share the local balance and interval proof. The grid-free argument needs neither the corner-run proposition nor the existence of a large standard grid. Part II uses only that version of the bound.
+\clearpage
+\namepart{PART II \quad / \quad GEOMETRIC REDUCTION}
+\input{geometry.tex}
+
+\begin{center}
+\begin{tikzpicture}[scale=3.44]
+\pgfmathsetmacro{\r}{.625}
+\pgfmathsetmacro{\b}{1-\r*\r}
+\pgfmathsetmacro{\x}{\b*(1-\r*\r/2)}
+\pgfmathsetmacro{\y}{\b*\r*sqrt(1-\r*\r/4)}
+\foreach \offset in {0,2.14} {
+ \begin{scope}[shift={(\offset,0)}]
+ \filldraw[fill=sky,draw=sea,thick] (0,0) node[below] {$P$}--(1,0) node[below] {$X$}--(\x,\y)--cycle;
+ \node[below,sea] at (.48,0) {\small $c$};
+ \node[left,sea] at ({.5*\x},{.5*\y}) {\small $b$};
+ \end{scope}
+}
+\filldraw[fill=sky,draw=sea,thick] (1,0)--(\x,\y) node[above] {$Y$}--({1+\x},\y)--cycle;
+\draw[gold,very thick] (1,0)--(\x,\y);
+\node[gold] at (.84,.22) {$a$};
+\node[sea,font=\small\sffamily\bfseries] at (.745,-.32) {A standard match};
+\begin{scope}[shift={(2.14,0)}]
+\coordinate (Z) at ({1+(\x-1)/\r},{\y/\r});
+\coordinate (V) at ({1+((\x-1)*\x+\y*\y)/\r},{\y/\r});
+\filldraw[draw=gold,fill=gold!8,thick] (1,0)--(V)--(Z)--cycle;
+\draw[gold,very thick] (1,0)--(Z);
+\node[gold,right] at (V) {\small opposite tile};
+\fill[ink] (\x,\y) circle(.88pt);
+\node[left=5pt,yshift=2pt] at (\x,\y) {$Y$};
+\node[sea,font=\small\sffamily\bfseries] at (.62,-.32) {A possible local failure};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+{\small\color{steel}At $e/f=5/8$ the orange side on the right has length $c>a$. It starts at $X$ and passes through $Y$. The picture shows the local obstruction, with no claim that it extends to an apex walk.}
+
+\clearpage
+\namepart{PART III \quad / \quad ARITHMETIC CERTIFICATE}
+\section{Why the positive drops cannot sum to the height}
+The following proof is from the archived note, §§5--7. Equation (1) there is
+$\sum_s|F_s(r)|=\sum_s\sigma_s F_s(r)= fD(r)$, $D(X)=1-2X^2$,
+where $\sigma_s$ is the sign of $F_s(r)$ and $\mathcal F_J$ is the set of three types in Part II, §1. Its references to sections are to that archived note.
+{\small\input{arithmetic.tex}}
+\clearpage
+\namepart{PART IV \quad / \quad SCOPE OF THE REVIEW}
+\input{scope.tex}
+\end{document}

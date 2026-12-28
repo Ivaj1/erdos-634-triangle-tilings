@@ -1,0 +1,17 @@
+Bandas 6. Combinaciones 477. Polinomios 1431. Signos correctos.
+Controles alterados rechazados: 18
+Cocientes divididos y binomios: 1431/1431 registros idénticos.
+Hasta 1000000 parejas 1109 N distintos 1109
+Conteo conservador {'excluido': 678, 'clasico': 172, 'otra_opcion': 259} representaciones 8893
+4p. Anterior 1700 excluidos 212 restantes 1488
+Diez primeros 4p: [668, 6476, 9356, 12764, 13436, 22028, 27116, 30092, 31676, 35996]
+Diez primeros N excluidos: [668, 3756, 6476, 8796, 9356, 9932, 12764, 13436, 22028, 22908]
+Controles 28, 44, 783068, 19052 y 6859 correctos.
+Censo directo: 1109 números y 8893 representaciones, sin discrepancias.
+Las 13 filas omiten el residuo 4. Solo beta, theta, doble y F3 admiten el 3.
+12p. Con pareja 2005 banda y cuártica 620 excluidos adicionales 71 restantes 549
+Manifest OK, 23 files.
+Six intervals, 1908 directed side choices, 477 triples, 1431 trace entries.
+678 numbers, 4641 representations, boundary and height alone suffice.
+668 credited separately. 677 without a located verdict, including 28 other-pair hits.
+Arithmetic audit passed. Geometric results are cited inputs.

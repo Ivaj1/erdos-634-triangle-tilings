@@ -1,0 +1,6 @@
+Manifest OK, 23 files.
+Six intervals, 1908 directed side choices, 477 triples, 1431 trace entries.
+678 numbers, 4641 representations, boundary and height alone suffice.
+668 credited separately. 677 without a located verdict, including 28 other-pair hits.
+Bonfioli. Five exact source files agree.
+Arithmetic audit passed. Geometric results are cited inputs.

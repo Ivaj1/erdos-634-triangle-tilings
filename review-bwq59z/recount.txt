@@ -1,0 +1,8 @@
+677 counts, 4637 representations, 1075 beta rows, all scale two
+alternative G1 176
+alternative G2-27 33
+alternative band 189
+main G2-24 398
+main G2-27 279
+G1 count values: 168 previous different pairs: 28
+Arithmetic and dependency labels only. No geometric premise is tested.

@@ -1,0 +1,19 @@
+Baseline hashes and Lean source guard OK
+Regression checks OK: grid strips, modular balance, short c covers, current, hull, caps
+677 counts, 4637 stored representations, 1075 beta rows independently recovered
+398 narrow, 312 wide, 176 G1 in 168 counts, 189 band, including 28 other-pair records
+Conditional scope only. The signed polynomial trace is unchanged.
+Manifest OK, 23 files.
+Six intervals, 1908 directed side choices, 477 triples, 1431 trace entries.
+678 numbers, 4641 representations, boundary and height alone suffice.
+668 credited separately. 677 without a located verdict, including 28 other-pair hits.
+Arithmetic audit passed. Geometric results are cited inputs.
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'Height634.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Height634.apex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Height634.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Height634.noIntegerAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Height634.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Height634.shortCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Height634.nonintegralBase' depends on axioms: [propext, Quot.sound]
+'Height634.branchBalance' depends on axioms: [propext, Quot.sound]
