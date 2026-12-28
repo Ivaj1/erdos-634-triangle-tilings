@@ -1,0 +1,31 @@
+{
+  "repository": "ElVec1o/erdos634_primes_and_N200",
+  "commit": "3680042ed966dd9b1ad052950b1e971fb2236e95",
+  "records": {
+    "bR": {
+      "path": "data/registry/registry_basebeta_NO_TILING_4.0.tsv",
+      "blob": "63e43546887008857607feeba8737b8578674887",
+      "bytes": 159904
+    },
+    "bcu": {
+      "path": "data/census/undecided_6.0.txt",
+      "blob": "cefab9bf38ff38d0e586fb545c43ecaaba7d56d3",
+      "bytes": 358974
+    },
+    "b5": {
+      "path": "data/registry/registry_tile_counts_TILING_EXISTS_5.0.tsv",
+      "blob": "becd35c574c876350bcb75fb0316787bb8254ed8",
+      "bytes": 33108
+    },
+    "b6": {
+      "path": "data/registry/registry_tile_counts_TILING_EXISTS_6.0.tsv",
+      "blob": "25fff44cf11f4446f381f95cb0a25c7d4dcea58a",
+      "bytes": 38570
+    },
+    "b8": {
+      "path": "data/TABLE_v8.1.tsv",
+      "blob": "1201b8ee4aeb7034731f96150e916eba2e2ebf77",
+      "bytes": 100843
+    }
+  }
+}
